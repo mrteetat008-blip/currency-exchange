@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter Animated</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="converter">
+        <h1>Currency Converter</h1>
+
+        <!-- ฝั่งบน: สกุลเงินต้น -->
+        <div class="currency-side" id="fromSide">
+            <select id="fromCurrency"></select>
+            <input type="number" id="fromAmount" placeholder="จำนวนเงิน" />
+            <div class="currency-display" id="fromDisplay"></div>
+        </div>
+
+        <!-- ฝั่งล่าง: สกุลเงินแปลง -->
+        <div class="currency-side" id="toSide">
+            <select id="toCurrency"></select>
+            <input type="text" id="toAmount" placeholder="ผลลัพธ์" readonly />
+            <div class="currency-display" id="toDisplay"></div>
+        </div>
+
+        <button id="convertBtn">แปลงค่าเงิน</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
